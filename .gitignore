@@ -1,0 +1,66 @@
+# ==========================================
+# Compiled Objects, Libraries, and Executables
+# ==========================================
+*.o
+*.obj
+*.gch
+*.pch
+*.a
+*.lib
+*.so
+*.dylib
+*.dll
+*.exe
+*.out
+*.app
+
+# ==========================================
+# CMake Build Outputs
+# ==========================================
+CMakeCache.txt
+CMakeFiles/
+CMakeCheckOutputs/
+CMakeScripts/
+Makefile
+cmake_install.cmake
+install_manifest.txt
+compile_commands.json
+
+# Common default CMake build directories
+build/
+Build/
+out/
+bin/
+
+# ==========================================
+# IDE and Editor Files
+# ==========================================
+# Visual Studio / MSVC
+.vs/
+*.user
+*.suo
+*.sln.docstates
+
+# Visual Studio Code
+.vscode/
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+
+# CLion / JetBrains
+.idea/
+cmake-build-*/
+
+# Xcode
+*.xcodeproj/*
+!*.xcodeproj/project.pbxproj
+*.xcworkspace/
+
+# ==========================================
+# Operating System & Temp Files
+# ==========================================
+.DS_Store
+Thumbs.db
+*.log
+*.tmp
+

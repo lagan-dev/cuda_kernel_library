@@ -1,0 +1,10 @@
+add_executable(add_test add_test.cc test_utils.cc)
+target_include_directories(add_test PRIVATE ../include)
+target_link_libraries(add_test PRIVATE ckl reference_ops GTest::gtest_main)
+add_test(NAME add_test COMMAND add_test)
+# target_compile_options(add_test PRIVATE -Wall -Wextra -Wpedantic -O3)
+
+add_executable(reduce_test reduce_test.cc test_utils.cc)
+target_include_directories(reduce_test PRIVATE ../include)
+target_link_libraries(reduce_test PRIVATE ckl reference_ops GTest::gtest_main)
+add_test(NAME reduce_test COMMAND reduce_test)
