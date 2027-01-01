@@ -15,7 +15,9 @@
     }                                                                          \
   } while (0)
 
-template <typename T> void InitializeData(std::vector<T> &input, int64_t n);
+template <typename T>
+void InitializeData(std::vector<T> &input, int64_t n,
+                    std::string format = "random");
 
 template <typename T>
 int64_t VerifyResults(const T *cpu, const T *gpu, int64_t n);
